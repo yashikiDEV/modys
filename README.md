@@ -50,7 +50,7 @@ import tela
 ```python
 from json_simplificado import salvar_json, carregar_json, atualizar_json
 
-salvar_json({"nome": "Yan", "idade": 25}, "usuario")
+salvar_json({"nome": "Pedro", "idade": 25}, "usuario")
 
 dados = carregar_json("usuario")
 print(dados)  # {'nome': 'Yan', 'idade': 25}
